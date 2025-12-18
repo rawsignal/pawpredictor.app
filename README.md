@@ -1,6 +1,6 @@
 # Privacy Policy for PawPredictor
 
-**Last Updated: December 14, 2024**
+**Last Updated: December 18, 2025**
 
 ## Overview
 
@@ -100,7 +100,7 @@ If you have questions about this Privacy Policy or wish to exercise your data ri
 
 **Email:** pp.trainingdata@gmail.com
 
-**GitHub:** [your-github-repo-url]
+**GitHub:** Privacy Policy(https://github.com/rawsignal/pawpredictor.app)
 
 ---
 
